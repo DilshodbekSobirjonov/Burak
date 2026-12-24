@@ -1,4 +1,4 @@
-console.log('started')
+import dotenv from 'dotenv'
+dotenv.config()
 
-// architectural pattern: mvc, dependency injection, mvp
-// design pattern: middleware, decorator
+console.log('Server started', process.env.MONGO_URL);
