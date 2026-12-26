@@ -1,0 +1,29 @@
+import express, { Request, Response } from "express";
+import {T} from "../libs/types/common"
+
+const memberController: T = {}
+memberController.goHome = (req: Request, res: Response)  => {
+    try {
+        res.send("home page")
+    } catch (err) {
+        console.log('error on home page', err)
+    }
+}
+
+memberController.getLogin = (req: Request, res: Response)  => {
+    try {
+        res.send("login page")
+    } catch (err) {
+        console.log('error on login page', err)
+    }
+}
+
+memberController.getSignUp = (req: Request, res: Response)  => {
+    try {
+        res.send("signup page")
+    } catch (err) {
+        console.log('error on signup page', err)
+    }
+}
+
+export default memberController
