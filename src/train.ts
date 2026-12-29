@@ -1,19 +1,48 @@
-//task m
+/* Project Standards:
+  - Logging standards
+  - Naming standards:
+      function, method, variable => CAMEL
+      class => PASCAL
+      folder => KEBAB
+      css => SNAKE
+  - Error handling
 
-interface SquareResult {
-  number: number;
-  squared: number;
-}
+*/
 
-function getSquareNumbers(collection: number[]): SquareResult[] {
-  const results: SquareResult[] = [];
 
-  collection.forEach((ele) => {
-    const squaredEle: number = ele ** 2;
-    results.push({ number: ele, squared: squaredEle });
+// task o
+function calculateSumOfNumbers(
+  arr: unknown[]
+) {
+  let sum: number = 0;
+
+  arr.forEach((ele) => {
+    if (typeof ele === "number" && Number.isInteger(ele)) {
+      sum += ele;
+    }
   });
 
-  return results;
+  console.log(sum);
 }
 
-console.log(getSquareNumbers([1, 2, 3]));
+calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]);
+
+// //task m
+
+// interface SquareResult {
+//   number: number;
+//   squared: number;
+// }
+
+// function getSquareNumbers(collection: number[]): SquareResult[] {
+//   const results: SquareResult[] = [];
+
+//   collection.forEach((ele) => {
+//     const squaredEle: number = ele ** 2;
+//     results.push({ number: ele, squared: squaredEle });
+//   });
+
+//   return results;
+// }
+
+// console.log(getSquareNumbers([1, 2, 3]));
