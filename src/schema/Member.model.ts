@@ -1,5 +1,5 @@
 import mongoose, {Schema} from "mongoose";
-import { MemberType, memberStatus } from "../libs/enums/member.enum";
+import { MemberType, MemberStatus } from "../libs/enums/member.enum";
 
 const memberSchema = new Schema({
     memberType: {
@@ -10,8 +10,8 @@ const memberSchema = new Schema({
 
     memberStatus: {
         type: String, 
-        enum: memberStatus,
-        default: memberStatus.ACTIVE
+        enum: MemberStatus,
+        default: MemberStatus.ACTIVE
     },
 
     memberNick: {
@@ -32,11 +32,11 @@ const memberSchema = new Schema({
         required: true
     },
 
-    memberAdress: {
+    memberAddress: {
         type: String
     },
 
-    memberDescription: {
+    memberDesc: {
         type: String
     },
 
