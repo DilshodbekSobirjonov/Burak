@@ -9,23 +9,34 @@
 
 */
 
+//task p 
 
-// task o
-function calculateSumOfNumbers(
-  arr: unknown[]
-) {
-  let sum: number = 0;
-
-  arr.forEach((ele) => {
-    if (typeof ele === "number" && Number.isInteger(ele)) {
-      sum += ele;
-    }
-  });
-
-  console.log(sum);
+function objectToArray(obj: object) {
+  const array: any[] = Object.entries(obj)
+  return array
 }
 
-calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]);
+
+
+objectToArray({a: 10, b: 20})
+console.log(objectToArray({a: 10, b: 20})) // return [["a", 10], ["b", 20]]
+
+// task o
+// function calculateSumOfNumbers(
+//   arr: unknown[]
+// ) {
+//   let sum: number = 0;
+
+//   arr.forEach((ele) => {
+//     if (typeof ele === "number" && Number.isInteger(ele)) {
+//       sum += ele;
+//     }
+//   });
+
+//   console.log(sum);
+// }
+
+// calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]);
 
 // //task m
 
