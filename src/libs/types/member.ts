@@ -1,9 +1,8 @@
 import { MemberStatus, MemberType } from "../enums/member.enum";
-import {ObjectId} from "mongoose";
-import mongoose from "mongoose";
+import { Types } from "mongoose";
 
 export interface Member {
-  _id: ObjectId;
+  _id: Types.ObjectId;
   memberType: MemberType;
   memberStatus: MemberStatus;
   memberNick: string;
