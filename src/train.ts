@@ -9,6 +9,16 @@
 
 */
 
+// task q
+
+function hasProperty(obj: Record<string, unknown>, key: string): boolean {
+  return Object.prototype.hasOwnProperty.call(obj, key);
+}
+
+console.log(hasProperty({ name: "BMW" }, "name")); // true
+console.log(hasProperty({ name: "BMW" }, "model")); // false
+
+
 //task p 
 
 function objectToArray(obj: object) {
