@@ -1,19 +1,44 @@
-// task o
-function  calculateSumOfNumbers(arr) {
-    let newArr = 0
 
-    arr.filter((ele) => {
-       if(Number.isInteger(ele)) {
-            newArr += ele
-         } 
-         return newArr
-    })
+function wordCheck(word) {
+    let reversed = word.split("").reverse()
+    console.log(word.split(""))
+    console.log(reversed)
 
-    console.log(newArr)
+    for(let i = 0; i < reversed.length; i++) {
+        if(word.split("")[i] !== reversed[i]) {
+            return false
+        }
+    }
+    return true
 }
 
+wordCheck('dad')
+let res = wordCheck('dad')
+console.log(res)
 
- calculateSumOfNumbers([10, "10", {son: 10}, true, 35]) 
+
+// function reverseWords(word) {
+//     console.log(word.split("").reverse().join(""))
+// }
+
+// reverseWords('Hello world')
+
+// // task o
+// function  calculateSumOfNumbers(arr) {
+//     let newArr = 0
+
+//     arr.filter((ele) => {
+//        if(Number.isInteger(ele)) {
+//             newArr += ele
+//          } 
+//          return newArr
+//     })
+
+//     console.log(newArr)
+// }
+
+
+//  calculateSumOfNumbers([10, "10", {son: 10}, true, 35]) 
 
 
 // task N
