@@ -1,38 +1,37 @@
 import express, { Request, Response } from "express";
-import {T} from "../libs/types/common"
-import MemberService from "../models/Member.service"
-import { MemberType } from "../libs/enums/member.enum"
+import { T } from "../libs/types/common";
+import MemberService from "../models/Member.service";
+import { MemberType } from "../libs/enums/member.enum";
 import { MemberInput, LoginInput } from "../libs/types/member";
 import Errors, { HttpCode, Message } from "../libs/errors";
 
+const restaurantController: T = {};
+restaurantController.goHome = (req: Request, res: Response) => {
+  try {
+    console.log("homepage");
+    res.render("home");
+  } catch (err) {
+    console.log("error on home page", err);
+  }
+};
 
-const restaurantController: T = {}
-restaurantController.goHome = (req: Request, res: Response)  => {
-    try {
-        console.log('homepage')
-        res.send("home page")
-    } catch (err) {
-        console.log('error on home page', err)
-    }
-}
+restaurantController.getLogin = (req: Request, res: Response) => {
+  try {
+    console.log("login");
+    res.render("login");
+  } catch (err) {
+    console.log("error on login page", err);
+  }
+};
 
-restaurantController.getLogin = (req: Request, res: Response)  => {
-    try {
-        console.log('login')
-        res.send("login page")
-    } catch (err) {
-        console.log('error on login page', err)
-    }
-}
-
-restaurantController.getSignUp = (req: Request, res: Response)  => {
-    try {
-        console.log('signup')
-        res.send("signup page")
-    } catch (err) {
-        console.log('error on signup page', err)
-    }
-}
+restaurantController.getSignUp = (req: Request, res: Response) => {
+  try {
+    console.log("signup");
+    res.render("login");
+  } catch (err) {
+    console.log("error on signup page", err);
+  }
+};
 
 restaurantController.processLogin = async (req: Request, res: Response) => {
   try {
@@ -50,7 +49,6 @@ restaurantController.processLogin = async (req: Request, res: Response) => {
   }
 };
 
-
 restaurantController.processSignup = async (req: Request, res: Response) => {
   try {
     console.log("processSignup");
@@ -65,7 +63,7 @@ restaurantController.processSignup = async (req: Request, res: Response) => {
     res.send(result);
   } catch (err) {
     console.log("Error, processSignup:", err);
-    res.send(err)
+    res.send(err);
   }
 };
 
